@@ -20,7 +20,6 @@ Un lieu, un réseau ou une agence reçoit, en dix jours ouvrés : la cartographi
 ### Phasage
 
 - **Phase 1 — Jackson Cardoso Leite + IA (ce démonstrateur).** Cartographie des flux, contrat de données, contrôles automatisés, lignage OpenLineage, rapport d'anomalies et de propagation : la chaîne complète tourne sur les exports du client, en données hébergées dans son périmètre.
-- **Phase 2 — Brendon Lucas Pereira da Silva, data scientist senior, dans le cadre d'un service contracté à rémunération garantie.** La phase 2 mobilise ses compétences d'industrialisation : instrumentation des traitements **PySpark** et des pipelines complexes, lignage à grande échelle sur **Databricks / Snowflake**, contrôles statistiques avancés et détection des changements de distribution, reproductibilité des plateformes de données. Son intervention démarre à la signature du contrat de service, sur des schémas et des données synthétiques, anonymisées ou publiques en phase d'ingénierie distante.
 
 ### Architecture
 
